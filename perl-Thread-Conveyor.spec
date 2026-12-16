@@ -12,6 +12,7 @@ BuildArch:	noarch
 BuildRequires:	make
 BuildRequires:	perl-devel
 BuildRequires:	perl(ExtUtils::MakeMaker)
+BuildRequires:	perl(Test::More)
 BuildRequires:	perl(load)
 BuildRequires:	perl(Thread::Serialize)
 BuildRequires:	perl(Thread::Tie) >= 0.09
